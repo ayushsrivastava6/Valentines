@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gattu ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <section class="screen active" id="screen1">
+            <h1 class="fade">Hellu Gattu 🌸</h1>
+            <p class="fade delay1">I wish I could ask you this in person...</p>
+            <button class="btn" onclick="nextScreen()">Continue</button>
+        </section>
+
+        <section class="screen" id="screen2">
+            <p class="fade">Some things stay constant, even with miles in between.</p>
+            <p class="fade delay1">You are my constant baby.</p>
+            <button class="btn" onclick="nextScreen()">One more thing</button>
+        </section>
+
+        <section class="screen" id="screen3">
+            <h2 class="fade">So…</h2>
+            <h1 class="fade delay1">Will you be my Valentine? 💖</h1>
+            <div class="buttons">
+                <button class="btn yes" onclick="accept()">Yes 💕</button>
+                <button class="btn yes" onclick="accept()">Of course 😌</button>
+            </div>
+        </section>
+
+        <section class="screen" id="screen4">
+            <h1 class="fade">Yayyyy I love you sooo much my love ❤️</h1>
+            <p class="fade delay1">Kheye nebo tomake kintu.</p>
+            <div class="hearts"></div>
+        </section>
+    </div>
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
